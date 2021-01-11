@@ -13,10 +13,10 @@ The flow will ultimately look like the following.
 Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated. Example shown below.
 
 
-buildSOTF5Tenant - buildSOTF5Tenant.yaml
-pushSOTF5Tenant - pushSOTF5Tenant.yaml
-onboard-HA-pair - onboardHAPair.yaml
-build-Infra - buildInfra.yaml
+* buildSOTF5Tenant - buildSOTF5Tenant.yaml
+* pushSOTF5Tenant - pushSOTF5Tenant.yaml
+* onboard-HA-pair - onboardHAPair.yaml
+* build-Infra - buildInfra.yaml
 
 
 
