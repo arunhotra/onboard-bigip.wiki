@@ -52,8 +52,10 @@ Create the following Templates, with vault credentials, place it in the project 
 
 Create an on-boarding workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
 
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-app_workflow.png)
 
+Add the same survey to this workflow template as we did for the first workflow. i.e. with variables bigip1_hostname, bigip2_hostname, version.
 
-
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-app-workflow-survey.png)
 
 
