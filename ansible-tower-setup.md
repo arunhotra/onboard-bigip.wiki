@@ -40,3 +40,19 @@ Create a survey on the on-boarding workflow template created previously with 3 t
 
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-workflow-template-survey2.png)
+
+## Workflow 2 - app workflow
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-workflow2.png)
+
+Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated.
+
+buildApp - appBuilds.yaml
+mapAppFQDNs - mapAppFQDNs.yaml
+
+Create an on-boarding workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
+
+
+
+
+
