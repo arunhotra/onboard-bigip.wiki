@@ -2,3 +2,21 @@ Some basic setup needs to be done in ansible tower before it can run the playboo
 
 Create an inventory (in our case we call it 'virtualDataCenter')
 
+Create a credential of Source Control type and enter your private key. Ansible tower will automatically encrypt it and make it invisible to GUI users but it can be used from now on.
+
+Create a project of type GIT, use the SCM credential created previously and point the SCM url to the onboard-bigip.git repository. Create another credential of type vault, and use the password that will be used for encrypting using vault. The default is 'admin'
+
+Workflow 1 - onborading workflow
+
+The flow will ultimately look like the following.
+
+Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated. Example shown below.
+
+
+buildSOTF5Tenant - buildSOTF5Tenant.yaml
+pushSOTF5Tenant - pushSOTF5Tenant.yaml
+onboard-HA-pair - onboardHAPair.yaml
+build-Infra - buildInfra.yaml
+
+
+
