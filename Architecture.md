@@ -5,9 +5,9 @@ The following diagram illustrates a sample lab architecture required for the sol
 
 ## Prerequisites for this solution
 
-Ansible tower
-vRA
-IPAM (infoblox DDI)
-github account
-postman (optional)
+* Ansible tower
+* vRA
+* IPAM (infoblox DDI)
+* github account
+* postman (optional)
 
