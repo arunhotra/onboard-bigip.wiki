@@ -47,10 +47,11 @@ Create a survey on the on-boarding workflow template created previously with 3 t
 
 Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated.
 
-buildApp - appBuilds.yaml
-mapAppFQDNs - mapAppFQDNs.yaml
+* buildApp - appBuilds.yaml
+* mapAppFQDNs - mapAppFQDNs.yaml
 
 Create an on-boarding workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
+
 
 
 
