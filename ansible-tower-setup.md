@@ -26,6 +26,10 @@ Create the following Templates, with vault credentials, place it in the project 
 * onboard-HA-pair - onboardHAPair.yaml
 * build-Infra - buildInfra.yaml
 
+Create an on-boarding workflow template and stitch the previously created templates in order.
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-create-workflow-template.png)
+
 The flow will ultimately look like the following.
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-onboardingworkflow.png)
