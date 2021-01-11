@@ -11,7 +11,7 @@ Create a project of type GIT, use the SCM credential created previously and poin
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-proj.png)
 
-Workflow 1 - onborading workflow
+## Workflow 1 - onborading workflow
 
 The flow will ultimately look like the following.
 
