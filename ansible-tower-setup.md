@@ -1,3 +1,4 @@
 Some basic setup needs to be done in ansible tower before it can run the playbooks successfully.
 
 Create an inventory (in our case we call it 'virtualDataCenter')
+
