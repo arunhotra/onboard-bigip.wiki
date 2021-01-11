@@ -30,7 +30,13 @@ Create an on-boarding workflow template and stitch the previously created templa
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-create-workflow-template.png)
 
-The flow will ultimately look like the following.
+The flow will ultimately look like the following after the previous step.
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-onboardingworkflow.png)
 
+Create a survey on the on-boarding workflow template created previously with 3 text variables, bigip1_hostname, bigip2_hostname, version.
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-workflow-survey-1.png) 
+
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-workflow-template-survey2.png)
