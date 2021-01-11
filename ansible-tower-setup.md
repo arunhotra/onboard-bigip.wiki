@@ -15,9 +15,7 @@ Create a project of type GIT, use the SCM credential created previously and poin
 
 ## Workflow 1 - onborading workflow
 
-The flow will ultimately look like the following.
-
-![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-onboardingworkflow.png)
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-workflow1.png)
 
 Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated. Example shown below.
 
@@ -28,5 +26,7 @@ Create the following Templates, with vault credentials, place it in the project 
 * onboard-HA-pair - onboardHAPair.yaml
 * build-Infra - buildInfra.yaml
 
+The flow will ultimately look like the following.
 
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-onboardingworkflow.png)
 
