@@ -30,12 +30,14 @@ To decrypt
 
 ### build_provider (ipam/nios) [task] 
 
-`  - name: Setup nios provider
+` 
+ - name: Setup nios provider
     set_fact:
       nios_provider:
         host: "{{inventory_hostname}}"
         username: "{{ipam_username}}"
-        password: "{{ipam_password}}"`
+        password: "{{ipam_password}}" 
+`
 
 
 ### Detailed explanation of playbooks/roles for each workflows
