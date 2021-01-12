@@ -85,3 +85,9 @@ Create a survey with variables bigip1_hostname, bigip2_hostname, current_version
 Finally, for this workflow we also have to add an extra-variable of 'Upgrade" set to True as shown in the diagram below.
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-upgrade-workflow-extra-variables.png)
+
+## Workflow 4 - update RPM
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-workflow4.png)
+
+For this workflow we need only one template with the playbook updateAS3RPM.yaml . No workflow template is required. There needs to be a survey with the same variables as workflow 1 or 2, i.e. bigip1_hostname, bigip2_hostname and version.
