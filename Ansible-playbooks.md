@@ -25,7 +25,7 @@ Commonly used throughout to build the provider variable from secrets. This fact 
 
 ### build_provider (ipam/nios) [task] 
 
-Commonly used throughout to build the provider variable from secrets. This fact "{{provider}}" is used to authenticate to the IPAM across several tasks.
+Commonly used throughout to build the provider variable from secrets. This fact "{{nios_provider}}" is used to authenticate to the IPAM across several tasks.
 
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/common/nios-provider.png)
