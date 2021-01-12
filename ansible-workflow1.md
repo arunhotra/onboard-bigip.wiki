@@ -22,6 +22,12 @@ This role is responsible for the following
 
 **pushSOTF5Tenant.yaml**
 
+This role is responsible for the following
+
+* _Gather the different IPs shared by the previous playbook. Populate a template using these values. _
+
+* _Push this populated template to the infra-repo for future use_
+
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/pushSOTF5Tenant/pushSOTF5Tenant.png)
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/pushSOTF5Tenant/PustSOTF5Tenant-template.png)
