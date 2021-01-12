@@ -40,8 +40,8 @@ This role is responsible for the following
 
 * _Initiate a deployment to the vRA. It needs to pass certain variables in a specific format. The vRA API details are here._
 
-* _There are two variables which are different per blue print. The catalog_item_id and the type_filter. There is a map in manage-secret role which determines which one to use based on the version. The onboardHAPair role just references that map. For example _
-* _`catalog_item_id: "{{ catalog_map.v15 }}"`_
+* _There are two variables which are different per blue print. The catalog_item_id and the type_filter. There is a map in manage-secret role which determines which one to use based on the version. The onboardHAPair role just references that map. For example 
+`catalog_item_id: "{{ catalog_map.v15 }}"`
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/onboardHAPair/onboardHAPair.png)
 
