@@ -2,7 +2,7 @@
 
 We use a role called manage-secret to manage all the secrets. The key-values pairs are defined in main.yaml and the values for the sensitive data are defined in secrets.yaml, which is explicitly imported.
 
-`**NOTE: The manage-secret is the first role every playbook calls so that it can consume all the secrets to use in tasks**`
+**`NOTE: The manage-secret is the first role every playbook calls so that it can consume all the secrets to use in tasks`**
 
 To change the vault password 
 
