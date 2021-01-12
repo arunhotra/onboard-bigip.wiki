@@ -8,3 +8,24 @@ Workflow 1 uses 4 playbooks
 * **onboardHAPair.yaml**
 * **buildInfra.yaml**
 
+
+
+**buildSOTF5Tenant.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/buildSOTF5Tenant/buildSOTF5Tenant.png)
+
+**pushSOTF5Tenant.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/pushSOTF5Tenant/pushSOTF5Tenant.png)
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/pushSOTF5Tenant/PustSOTF5Tenant-template.png)
+
+**onboardHAPair.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/onboardHAPair/onboardHAPair.png)
+
+**buildInfra.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/buildInfra/buildInfra.png)
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/buildInfra/buildInfra-do.png)
