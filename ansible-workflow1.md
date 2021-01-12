@@ -47,6 +47,17 @@ This role is responsible for the following
 
 **buildInfra.yaml**
 
+This role is responsible for the following
+
+* _Obtain the data required for creating the HA pair from the infrastructure repository_
+
+* _Upload and install the DO and AS3 RPMs_
+
+* _Populate the values into a pre existing template and create the body for declarative onboarding_
+
+* _Post the body to the API of DO to create a HA pair in a sync group_
+
+
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/buildInfra/buildInfra.png)
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/buildInfra/buildInfra-do.png)
