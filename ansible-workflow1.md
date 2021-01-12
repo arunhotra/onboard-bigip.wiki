@@ -12,6 +12,8 @@ Workflow 1 uses 4 playbooks
 
 **buildSOTF5Tenant.yaml**
 
+The objective of this role is to 
+
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow1/buildSOTF5Tenant/buildSOTF5Tenant.png)
 
 **pushSOTF5Tenant.yaml**
