@@ -67,7 +67,7 @@ Create the following Templates, with vault credentials, place it in the project 
 
 Create an on-boarding workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
 
-https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-upgrade-workflow.png
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-upgrade-workflow.png)
 
 Create a survey with variables bigip1_hostname, bigip2_hostname, current_version and version. Please note that for this workflow, the 'current_version' is the version that the BIG-IP's are on and 'version' is the version that they want to go to.
 
