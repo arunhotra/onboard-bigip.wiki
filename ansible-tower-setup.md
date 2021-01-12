@@ -50,7 +50,7 @@ Create the following Templates, with vault credentials, place it in the project 
 * buildApp - appBuilds.yaml
 * mapAppFQDNs - mapAppFQDNs.yaml
 
-Create an on-boarding workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
+Create an app workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-app_workflow.png)
 
@@ -64,8 +64,17 @@ Add the same survey to this workflow template as we did for the first workflow. 
 
 Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated.
 
+* onboarding_workflow - this is the workflow template created for workflow 1 (we will reuse this)
+* prepUpgradeEnv - prepUpgradeEnv.yaml
+* checkAS3URI - checkAS3URI.yaml
+* checkErrors - This is just an approval node ( in case if there is an error, it gives control to the user)
+* buildApp - appBuilds.yaml
+* testAppsNew - testAppsNew.yaml
+* testAppsCurrent - testAppsCurrent.yaml
+* compareAppStatus - compareAppStatus.yaml
+* mapAppFQDNs - mapAppFQDNs.yaml
 
-Create an on-boarding workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
+Create an upgrade workflow template and stitch the previously created templates in order.The flow will ultimately look like the following after the previous step.
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-upgrade-workflow.png)
 
