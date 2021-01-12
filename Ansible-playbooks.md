@@ -18,26 +18,25 @@ To decrypt
 
 ### build_provider (BIG-IP) [task] 
 
-`  - name: Setup provider
+ - name: Setup provider
     set_fact:
       provider:
         server: "{{VirtualMachine_Network0_Address}}"
         user: "{{bigip_username}}"
         password: "{{bigip_password}}"
         server_port: "{{bigip_port}}"
-        validate_certs: "{{validate_certs}}"`
+        validate_certs: "{{validate_certs}}"
 
 
 ### build_provider (ipam/nios) [task] 
 
-` 
+
  - name: Setup nios provider
     set_fact:
       nios_provider:
         host: "{{inventory_hostname}}"
         username: "{{ipam_username}}"
         password: "{{ipam_password}}" 
-`
 
 
 ### Detailed explanation of playbooks/roles for each workflows
