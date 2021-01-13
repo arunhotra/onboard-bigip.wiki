@@ -11,11 +11,17 @@ Workflow 3 uses the following playbooks on top of workflow1 being reused
 *  **compareAppStatus.yaml**
 *  **mapAppFQDNs.yaml**
 
+The onboarding workflow and the appBuilds are re-used from the first two workflows and are exactly the same
 
 
 ***
 
 * **prepUpgradeEnv.yaml**
+
+This role is responsible for the following
+
+* _Cleanup the temp directories to prepare for use._
+* _Share the 'upgrade' variable upstream (set to true indicating that this is the upgrade workflow - this will be used later in mapping of the FQDNs appropriately)_
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-prep-env.png)
 
