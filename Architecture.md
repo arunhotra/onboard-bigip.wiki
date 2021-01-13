@@ -15,6 +15,7 @@ The following diagram illustrates a sample lab architecture required for the sol
 
 Structure of the [infrastructure repository](https://github.com/arunhotra/infra-repo)
 
- Datacenter (top-level),
+>  Datacenter (top-level),
  big-ip-hostname .json (inside each datacenter),
  envDefaultBuildvalues.json (inside each datacenter)
+
