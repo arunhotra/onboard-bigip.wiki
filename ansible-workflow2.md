@@ -25,4 +25,11 @@ This play is responsible for the following
 
 * **mapAppFQDNs.yaml**
 
+This play is responsible for the following
+
+_Talk to the App repository and get the current IP of the Production VIP
+_Make REST calls to the IPAM API and map the Application FQDNs to the corresponding production VIP
+_All the tasks in this play run based on the 'upgrade' variable, only the first task runs in this workflow, which expects the 'upgrade' variable to not exist._
+
+
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow2/app-workflow-map-fqdns.png)
