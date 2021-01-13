@@ -24,38 +24,38 @@ Commonly used throughout to build the provider variable from secrets. This fact 
 
 **Variables used in the manage-secret role**
 
-* bigip_username
-* bigiq_pass
-* bigip_port
-* validate_certs
+These can be found in main.yaml of the role manage-secret. The sensitive items will be in "{{ }}", and these are entered in secrets.yaml and that is encrypted using vault.
 
-* ipam_hostname
-* ipam_username
-* ipam_password
+* bigip_username - username to login to BIG-IP
+* bigiq_pass - password for BIG-IP
+* bigip_port - BIG-IP port (443)
+* validate_certs - Do you want to validate certs (no if using self signed cert)
 
-* bigiq
-* bigiq_user
-* bigip_password
-* lic_pool
+* ipam_hostname - IPAM host/IP
+* ipam_username - IPAM username
+* ipam_password - IPAM password
 
-* tower_username
-* tower_password
+* bigiq - BIG-IQ hostname
+* bigiq_user - BIG-IQ user
+* bigip_password - BIG-IQ password
+* lic_pool - This is the name of the license pool on BIG-IQ 
+
+* tower_username - Ansible tower username
+* tower_password - Ansible tower password
 
 
-* VRA_username
-* VRA_tenant
-* VRA_password
+* VRA_username - vRA username
+* VRA_tenant - vRA tenant being used
+* VRA_password - vRA password
 
-* catalog_map:
-*   v15: 
-*   v16:
+* catalog_map - This is used for blueprint ID, this is a dictionary with keys as versions and values as the ID's for the corresponding VRA blueprint
 
-* type_filter_map:
-*   v15: 
-*   v16: 
+* type_filter_map - This is used for type_filter, this is a dictionary with keys as versions and values as the type_filter's for the corresponding VRA blueprint
 
-* business_group_id: 7641c8bd-32d1-4e57-acd2-61a21ea759fa
-* requestedFor: lsimon@vsphere.local
+
+* business_group_id - This is the business_group_id for vRA
+* requestedFor - this field is the requestedFor field from vRA (typically username@tenant)
+
 ### build_provider (ipam/nios) [task] 
 
 Commonly used throughout to build the provider variable from secrets. This fact "{{nios_provider}}" is used to authenticate to the IPAM across several tasks.
