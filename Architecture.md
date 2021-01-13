@@ -17,9 +17,8 @@ The following diagram illustrates a sample lab architecture required for the sol
 
 These are the two types of files under each datacenter
 
- [big-ip-hostname](https://raw.githubusercontent.com/arunhotra/infra-repo/master/virtualDataCenter/bigip-example.json) - Contains the IP information like management IPs and Self IPs.
+*  [big-ip-hostname](https://raw.githubusercontent.com/arunhotra/infra-repo/master/virtualDataCenter/bigip-example.json) - Contains the IP information like management IPs and Self IPs.
 
-***
 
- [envDefaultBuildvalues](https://raw.githubusercontent.com/arunhotra/infra-repo/master/virtualDataCenter/envDefaultBuildvalues.json) - Contains the default information for that particular datacenter, e.g. DNS,NTP, AS3 and DO RPM values, SNMP etc.
+*  [envDefaultBuildvalues](https://raw.githubusercontent.com/arunhotra/infra-repo/master/virtualDataCenter/envDefaultBuildvalues.json) - Contains the default information for that particular datacenter, e.g. DNS,NTP, AS3 and DO RPM values, SNMP etc.
 
