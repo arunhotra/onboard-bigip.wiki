@@ -13,7 +13,7 @@ The following diagram illustrates a sample lab architecture required for the sol
 * github account
 * postman (optional)
 
-Structure of the [infrastructure repository](https://github.com/arunhotra/infra-repo)
+### Structure of the [infrastructure repository](https://github.com/arunhotra/infra-repo)
 
 These are the two types of files under each datacenter
 
