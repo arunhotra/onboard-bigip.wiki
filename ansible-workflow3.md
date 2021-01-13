@@ -5,7 +5,7 @@ Workflow 3 uses the following playbooks on top of workflow1 being reused
 * **onboarding workflow [(workflow 1 reused)](https://github.com/arunhotra/onboard-bigip/wiki/ansible-workflow1)**
 * **prepUpgradeEnv.yaml**
 *  **checkAS3URI.yaml**
-*  **appBuilds.yaml [(workflow 2 reused)](https://github.com/arunhotra/onboard-bigip/wiki/ansible-workflow2) **
+*  **appBuilds.yaml [(workflow 2 reused)](https://github.com/arunhotra/onboard-bigip/wiki/ansible-workflow2)**
 *  **testAppsNew.yaml**
 *  **testAppsCurrent.yaml**
 *  **compareAppStatus.yaml**
