@@ -15,6 +15,6 @@
 
 Structure of the [infrastructure repository](https://github.com/arunhotra/infra-repo)
 
- Datacenter <top-level>,
- big-ip-hostname .json <inside each datacenter>,
- envDefaultBuildvalues.json <inside each datacenter>
+ Datacenter (top-level),
+ big-ip-hostname .json (inside each datacenter),
+ envDefaultBuildvalues.json (inside each datacenter)
