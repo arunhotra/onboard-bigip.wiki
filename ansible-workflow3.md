@@ -10,3 +10,28 @@ Workflow 3 uses the following playbooks on top of workflow1 being reused
 *  **testAppsCurrent.yaml**
 *  **compareAppStatus.yaml**
 *  **mapAppFQDNs.yaml**
+
+
+
+***
+
+* **prepUpgradeEnv.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-prep-env.png)
+
+*  **checkAS3URI.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-checkAS3URI.png)
+
+*  **testAppsNew.yaml** and *  **testAppsCurrent.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-testApps.png)
+
+*  **compareAppStatus.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-compare-status.png)
+
+*  **mapAppFQDNs.yaml**
+
+![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-map-fqdns.png)
+
