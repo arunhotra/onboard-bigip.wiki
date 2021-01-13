@@ -46,14 +46,16 @@ Theses role is responsible for the following (for new BIG-IP HA pair, and Existi
 
 This role is responsible for the following
 
+
+* _Compare the availability status of the new and old pools (these values are passed from the previous play)_
+* _If they are the same set the variable 'test_success' to true_
+
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-compare-status.png)
 
 *  **mapAppFQDNs.yaml**
 
 This role is responsible for the following
 
-* _Compare the availability status of the new and old pools (these values are passed from the previous play)_
-* _If they are the same set the variable 'test_success' to true_
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-map-fqdns.png)
 
