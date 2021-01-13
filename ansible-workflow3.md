@@ -27,9 +27,18 @@ This role is responsible for the following
 
 *  **checkAS3URI.yaml**
 
+This role is responsible for the following
+
+* _Check whether the AS3 API is available for taking requests - this is just a safety measure_
+
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-checkAS3URI.png)
 
 *  **testAppsNew.yaml** and *  **testAppsCurrent.yaml**
+
+Theses role is responsible for the following (for new BIG-IP HA pair, and Existing HA pair )
+
+* _Obtain the availability status of the new apps and the current apps in variable format_
+* _Pass these values upstream for comparison_
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-testApps.png)
 
