@@ -33,7 +33,7 @@ This role is responsible for the following
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-checkAS3URI.png)
 
-*  **testAppsNew.yaml** and *  **testAppsCurrent.yaml**
+*  **testAppsNew.yaml** and   **testAppsCurrent.yaml**
 
 Theses role is responsible for the following (for new BIG-IP HA pair, and Existing HA pair )
 
