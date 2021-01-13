@@ -26,3 +26,6 @@ These are the two types of files under each datacenter
 
 App repository consists of yaml files for each application. Inside, it contains app related truths like app_name, IPs, template to use for that app etc. [Here](https://raw.githubusercontent.com/arunhotra/app-repo/master/app1.yaml) is a sample app.
 
+### BIG-IQ
+
+BIG-IQ is used as a license manager. A license pool needs to be created and the reg-keys need to be added to that pool. Refer to this [link](https://support.f5.com/csp/article/K77706009) for more details. The AS3 declaration will automatically refer to this pool in its template and BIG-IPs will talk to BIG-IQ and license themselves. 
