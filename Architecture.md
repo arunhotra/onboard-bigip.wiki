@@ -5,8 +5,10 @@ The following diagram illustrates a sample lab architecture required for the sol
 
 ## Prerequisites for this solution
 
-* Ansible tower
-* vRA
+* Ansible tower (3.7 and above)
+* BIG-IP ova image (custom can be used to avoid default passwords)
+* BIG-IQ (7.1) - for licensing**
+* vRA (integrated with vSphere and fully functioning)
 * IPAM (infoblox DDI)
 * github account
 * postman (optional)
