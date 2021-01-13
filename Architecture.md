@@ -15,7 +15,6 @@ The following diagram illustrates a sample lab architecture required for the sol
 
 Structure of the [infrastructure repository](https://github.com/arunhotra/infra-repo)
 
-Datacenter
-   |
-   ----> < big-ip-hostname >.json
-   ----> envDefaultBuildvalues.json
+> Datacenter
+> big-ip-hostname .json
+> envDefaultBuildvalues.json
