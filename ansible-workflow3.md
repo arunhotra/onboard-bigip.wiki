@@ -56,6 +56,9 @@ This role is responsible for the following
 
 This role is responsible for the following
 
+* _Obtain the new(alternate) VIP IP addresses for the apps_
+* _Talk to the IPAM API and map the new IP to the FQDN (if 'upgrade' and 'test_success' are true). This process will be repeated for each app._
+* _Talk to the IPAM API and un-map the old IP to the FQDN (if 'upgrade' and 'test_success' are true). This process will be repeated for each app._
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible/Workflow3/upg-workflow-map-fqdns.png)
 
