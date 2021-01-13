@@ -13,3 +13,9 @@ The following diagram illustrates a sample lab architecture required for the sol
 * github account
 * postman (optional)
 
+Structure of the [infrastructure repository](https://github.com/arunhotra/infra-repo)
+
+Datacenter
+   |
+   ----> < big-ip-hostname >.json
+   ----> envDefaultBuildvalues.json
