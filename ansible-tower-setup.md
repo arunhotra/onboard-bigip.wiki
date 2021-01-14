@@ -5,7 +5,9 @@ Some basic setup needs to be done in ansible tower before it can run the playboo
 Create an inventory (in our case we call it 'virtualDataCenter')
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-inventory.png)
 
-Create a credential of Source Control type and enter your private key. Ansible tower will automatically encrypt it and make it invisible to GUI users but it can be used from now on.Create another credential of type vault, and use the password that will be used for encrypting using vault. The default is 'admin'
+* _Create a credential of Source Control type and enter your private key. Ansible tower will automatically encrypt it and make it invisible to GUI users but it can be used from now on. The public key needs to be added to the repository. _
+
+* _Create another credential of type vault, and use the password that will be used for encrypting using vault. The default is 'admin'_
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-credential.png)
 
