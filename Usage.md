@@ -9,3 +9,5 @@ To run the workflows, click on templates for the corresponding workflow and clic
 In case of upgrade, there will be current version and version, fill those and click next and launch.
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/usage/usage4.png)
+
+Once they are launched, you can see them in the jobs section. You can also look at historical jobs in the jobs section.
