@@ -11,7 +11,7 @@ Create an inventory (in our case we call it 'virtualDataCenter')
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-credential.png)
 
-Create a project of type GIT, use the SCM credential created previously and point the SCM url to the onboard-bigip.git repository. 
+* _Create a project of type GIT, use the SCM credential created previously and point the SCM url to the onboard-bigip.git repository. _
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-proj.png)
 
@@ -19,7 +19,7 @@ Create a project of type GIT, use the SCM credential created previously and poin
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-workflow1.png)
 
-Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated. Example shown below.
+* _Create the following Templates, with vault credentials, place it in the project you created and the inventory and use the corresponding playbook as indicated. Example shown below._
 
 ![](https://github.com/arunhotra/onboard-bigip/blob/master/images/ansible-tower/ansible-tower-buildSOTF5Tenant.png)
 
