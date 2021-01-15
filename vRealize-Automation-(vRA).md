@@ -1,4 +1,7 @@
-*The following assumes you have a working vRA environment, appropriate credentials/permissions, and necessary prerequisites.*
+***
+> * vRealize Automation version ​​7.6.0.850
+> * The following assumes you have a working vRA environment, appropriate credentials/permissions, and necessary prerequisites.
+***
 
 
 ### vRA Blueprints
