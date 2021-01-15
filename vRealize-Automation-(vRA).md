@@ -40,13 +40,14 @@ We built two (almost) identical blueprints. One blueprint for BIG-IP v15 and the
       * In the Name field append 'Name' and in the value field enter the name of the vlan exactly as it's named in vSphere for each nic
       * picGoesHere
   * Security - empty in our use case
-  * Properties 
-    * here we selected the SovLabs modules/profiles that were created previously - IPAM profiles, Ansible Tower profiles, etc
+  * Properties > Custom Properties 
+    * Here we add five custom properties, click New to add each one
       * pic here
-    * Custom Properties Tab
-      * This is where you'll set the custom OVA properties that were set, such as, mgmt IP info and root/admin passwords
-        * pic here
-      * If you see above there is also a 'Hostname' key, vRA provides some default key's that can but used.  In this case we are passing the Hostname to the blueprint, you could also use SovLabs plugin to dynamically create the name for you. 
+      * Name = "VMware.Ovf.Configuration.net.mgmt.addr"
+        1. Value = can be empty; I added /27 as a reminder of the subnet for the mgmt network.  This will get overwritten when submitting the blueprint
+        2. Check the box in the far right: "Show in Request". This tells the blueprint to open this field up for input when deploying the blueprint
+      * Enter the appropriate information for the gateway, the passwords for root and admin.  Note: These can be fields that can be exposed when deploying the blueprint, to do so you would select "Show in Request". In our case we hard coded these values. 
+      * Name = "Hostname" - we also exposed this field as input when the blueprint is deployed. This serves as the name you will see for the virtual machine in vSphere.
   * Profiles - empty in our use case
 
 # Finding the API endpoint to deploy blueprint:
