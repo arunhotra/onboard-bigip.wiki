@@ -43,7 +43,8 @@ We built two (almost) identical blueprints. One blueprint for BIG-IP v15 and the
   * Security - empty in our use case
   * Properties > Custom Properties 
     * Here we add five custom properties, click New to add each one
-      * ![custPropTab](https://github.com/arunhotra/onboard-bigip/blob/master/images/vRA/propertiespassMachine.png)      * Name = "VMware.Ovf.Configuration.net.mgmt.addr"
+      * ![custPropTab](https://github.com/arunhotra/onboard-bigip/blob/master/images/vRA/propertiespassMachine.png)
+      * Name = "VMware.Ovf.Configuration.net.mgmt.addr"
         1. Value = can be empty; I added /27 as a reminder of the subnet for the mgmt network.  This will get overwritten when submitting the blueprint
         2. Check the box in the far right: "Show in Request". This tells the blueprint to open this field up for input when deploying the blueprint
       * Enter the appropriate information for the gateway, the passwords for root and admin.  Note: These can be fields that can be exposed when deploying the blueprint, to do so you would select "Show in Request". In our case we hard coded these values. 
