@@ -9,12 +9,12 @@ We built two (almost) identical blueprints. One blueprint for BIG-IP v15 and the
 
 * In vRA navigate to Design > Blueprints > New
 * A window with 3 tabs will appear
-  * General - give the Blueprint a name. In our case we used BIGIPHAPair_v15 and BIGIPHAPair_v16. Set 
+  * General - give the Blueprint a name. In our case we used BIGIPHAPair_v15 and BIGIPHAPair_v16.
     * pic here
   * We left everything else default
 * Select 'Machine Types' in the left hand column and then drag and drop two 'vSphere (vCenter) Machine' to the canvas
   * pic here
-* Select one of the vSphere machine on the canvas and configuration options will appear with 8 different tabs: General, Build Information, Machine Resources, Storage, Network, Security, Properties, Profiles
+* Select one of the two vSphere machine on the canvas and configuration options will appear with 8 different tabs: General, Build Information, Machine Resources, Storage, Network, Security, Properties, Profiles
   * General
     * Provide a name (ie F5_appliance1 or F5_appliance2)
     * Provide maximum instance, in our case the max instance was 1.
@@ -49,6 +49,7 @@ We built two (almost) identical blueprints. One blueprint for BIG-IP v15 and the
       * Enter the appropriate information for the gateway, the passwords for root and admin.  Note: These can be fields that can be exposed when deploying the blueprint, to do so you would select "Show in Request". In our case we hard coded these values. 
       * Name = "Hostname" - we also exposed this field as input when the blueprint is deployed. This serves as the name you will see for the virtual machine in vSphere.
   * Profiles - empty in our use case
+* Repeat the above steps for the second machine on the canvas using a different name in the General > ID field. All other settings should be the same.
 
 # Finding the API endpoint to deploy blueprint:
 * POST - ​Obtaining a token​
