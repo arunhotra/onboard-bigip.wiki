@@ -113,7 +113,7 @@ Step 5 - POST TO VRA TO CREATE VIRTUAL MACHINES
   * Content-Type: application/json
 
 * data/payload:
-'''
+```
 {
     "type": "com.vmware.vcac.catalog.domain.request.CatalogItemProvisioningRequest",
     "catalogItemId": "{{consumer-catalog-item-guid}}",
@@ -145,7 +145,7 @@ Step 5 - POST TO VRA TO CREATE VIRTUAL MACHINES
         "_number_of_instances": 1
     }
 }
-'''
+```
 
 Step 6 - CHECK STATUS OF PREVIOUS POST
 
