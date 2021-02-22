@@ -57,3 +57,66 @@ We built two (almost) identical blueprints. One blueprint for BIG-IP v15 and the
 * GET - Obtaining the blueprint ID
 * GET - Obtaining the blueprint declaration and required fields
 * POST - Blueprint declaration to build virtual machines
+
+
+Step 1 - GET TOKEN
+
+* REST endpoint - POST:
+  * https://{{va-fqdn}}/identity/api/tokens
+    
+* headers:
+  * Accept: application/json
+  * Content-Type: application/json
+
+* data/payload:
+  * {"username":"{{username}}","password":"{{password}}","tenant":"{{tenant}}"}
+
+Step 2 - GET CATALOG ITEMS(BLUEPRINTS)
+
+* REST endpoint - GET:
+  * https://{{va-fqdn}}/catalog-service/api/consumer/entitledCatalogItems
+
+* headers:
+  * Accept: application/json
+  * Authorization: Bearer <token>
+
+
+Step 3 - GET BUSINESS GROUP/SUB-TENANT GUID ID
+
+* REST endpoint - GET:
+  * https://{{va-fqdn}}/identity/api/tenants/{{tenant}}/subtenants/
+
+* headers:
+  * Accept: application/json
+  * Authorization: Bearer <token>
+
+
+Step 4 - GET TEMPLATE FOR CATALOG ITEMS(BLUEPRINTS)
+
+* REST endpoint - GET:
+  * https://{{va-fqdn}}/catalog-service/api/consumer/entitledCatalogItems/{{consumer-catalog-item-guid}}/requests/template?businessGroupId={{subtenant-guid}}&requestedFor={{username}}@vsphere.local
+    
+* headers:
+  * Accept: application/json
+  * Authorization: Bearer <token>
+    
+
+Step 5 - POST TO VRA TO CREATE VIRTUAL MACHINES
+
+* REST endpoint - POST:
+  * https://{{va-fqdn}}/catalog-service/api/consumer/entitledCatalogItems/{{consumer-catalog-item-guid}}/requests?businessGroupId={{subtenant-guid}}&requestedFor={{username@domain}}
+
+* headers:
+  * Accept: application/json
+  * Authorization: Bearer <token>
+  * Content-Type: application/json
+
+    
+Step 6 - CHECK STATUS OF PREVIOUS POST
+
+* REST endpoint - GET:
+  * https://{{va-fqdn}}/catalog-service/api/consumer/requests/{{deployment-id}}
+
+* headers:
+  * Accept: application/json
+  * Authorization: Bearer <token>
