@@ -112,7 +112,41 @@ Step 5 - POST TO VRA TO CREATE VIRTUAL MACHINES
   * Authorization: Bearer <token>
   * Content-Type: application/json
 
-    
+* data/payload:
+'''json
+{
+    "type": "com.vmware.vcac.catalog.domain.request.CatalogItemProvisioningRequest",
+    "catalogItemId": "{{consumer-catalog-item-guid}}",
+    "requestedFor": "{{username@domain}}",
+    "businessGroupId": "{{subtenant-guid}}",
+    "description": null,
+    "reasons": null,
+    "data": {
+        "DataCenter": "{{datacenter}}",
+        "Appliance": {
+            "componentTypeId": "com.vmware.csp.component.cafe.composition",
+            "componentId": null,
+            "classId": "Blueprint.Component.Declaration",
+            "typeFilter": "{{typeFilter}}",
+            "data": {
+                "Hostname": "{{hostname}}"
+            }
+        },
+        "Appliance2": {
+            "componentTypeId": "com.vmware.csp.component.cafe.composition",
+            "componentId": null,
+            "classId": "Blueprint.Component.Declaration",
+            "typeFilter": "f5SovlabsHaPair*F5_appliance2",
+            "data": {
+                "Hostname": "{{hostname2}}"
+            }
+        },
+        "_leaseDays": null,
+        "_number_of_instances": 1
+    }
+}
+'''
+
 Step 6 - CHECK STATUS OF PREVIOUS POST
 
 * REST endpoint - GET:
