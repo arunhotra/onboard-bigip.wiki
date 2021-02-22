@@ -55,6 +55,7 @@ We built two (almost) identical blueprints. One blueprint for BIG-IP v15 and the
 # Finding the API endpoint to deploy blueprint:
 * POST - ​Obtaining a token​
 * GET - Obtaining the blueprint ID
+* GET - Obtain business group/sub-tenant guid id
 * GET - Obtaining the blueprint declaration and required fields
 * POST - Blueprint declaration to build virtual machines
 
